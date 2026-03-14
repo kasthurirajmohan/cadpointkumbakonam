@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Summer Special - 30% OFF Courses</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: #f5f7fa;
+        }
+        
+        /* Professional Navbar Styles */
+        .navbar {
+            background: white !important;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            padding: 12px 0;
+        }
+        
+        .navbar-brand img {
+            height: 45px;
+            width: auto;
+        }
+        
+        .nav-link {
+            font-weight: 500;
+            color: #2c3e50 !important;
+            margin: 0 8px;
+            font-size: 14px;
+            padding: 8px 12px !important;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+        
+        .nav-link:hover {
+            background: #f0f7ff;
+            color: #3498db !important;
+        }
+        
+        /* Social Icons */
+        .social-nav-icons {
+            display: flex;
+            gap: 12px;
+            margin-left: 15px;
+        }
+        
+        .social-nav-icons a {
+            color: #2c3e50;
+            font-size: 18px;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #f8f9fa;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        
+        .social-nav-icons .whatsapp:hover {
+            background: #25D366;
+            color: white;
+        }
+        
+        .social-nav-icons .instagram:hover {
+            background: #E4405F;
+            color: white;
+        }
+        
+        /* Floating Social Buttons */
+        .floating-social {
+            position: fixed;
+            bottom: 30px;
+            right: 20px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        
+        .floating-social a {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 26px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        
+        .floating-social a:hover {
+            transform: scale(1.1);
+        }
+        
+        .floating-social .whatsapp-float {
+            background: #25D366;
+        }
+        
+        .floating-social .instagram-float {
+            background: linear-gradient(45deg, #f09433, #d62976, #962fbf);
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 90px 0 60px;
+            text-align: center;
+            margin-top: 72px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.05" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,165.3C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+            background-repeat: no-repeat;
+            background-position: bottom;
+            background-size: cover;
+        }
+        
+        .offer-badge {
+            background: #ff6b6b;
+            color: white;
+            padding: 8px 25px;
+            border-radius: 50px;
+            display: inline-block;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(255,107,107,0.3);
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .hero-section h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .hero-section .lead {
+            font-size: 16px;
+            max-width: 700px;
+            margin: 0 auto 25px;
+            opacity: 0.95;
+        }
+        
+        /* Audience Tags */
+        .audience-tags {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 25px 0;
+            flex-wrap: wrap;
+        }
+        
+        .audience-tag {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(5px);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 500;
+            font-size: 14px;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .audience-tag i {
+            margin-right: 8px;
+            color: #ff6b6b;
+        }
+        
+        /* Countdown Timer */
+        .countdown-timer {
+            background: rgba(0,0,0,0.2);
+            backdrop-filter: blur(5px);
+            padding: 25px;
+            border-radius: 20px;
+            margin: 20px auto;
+            max-width: 650px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .countdown-timer h4 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        
+        .timer-box {
+            display: inline-block;
+            margin: 0 15px;
+            background: rgba(255,255,255,0.1);
+            padding: 15px 20px;
+            border-radius: 12px;
+            min-width: 90px;
+        }
+        
+        .timer-number {
+            font-size: 36px;
+            font-weight: bold;
+            color: #f39c12;
+            line-height: 1.2;
+        }
+        
+        .timer-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            opacity: 0.8;
+            letter-spacing: 1px;
+        }
+        
+        /* Student Types */
+        .student-types {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px 15px;
+            flex-wrap: wrap;
+        }
+        
+        .student-type-card {
+            background: white;
+            padding: 20px 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            text-align: center;
+            flex: 1;
+            min-width: 140px;
+            border: 1px solid #eef2f6;
+            transition: all 0.3s;
+        }
+        
+        .student-type-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(52,152,219,0.1);
+            border-color: #3498db;
+        }
+        
+        .student-type-card i {
+            font-size: 36px;
+            color: #3498db;
+            margin-bottom: 10px;
+        }
+        
+        .student-type-card h4 {
+            font-size: 16px;
+            margin-bottom: 5px;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+        
+        .student-type-card p {
+            font-size: 13px;
+            color: #7f8c8d;
+            margin: 0;
+        }
+        
+        /* Women's Day Message */
+        .women-day-message {
+            background: linear-gradient(135deg, #f39c12, #f1c40f);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 15px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 10px 30px rgba(243,156,18,0.2);
+        }
+        
+        .women-day-message i {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        
+        .women-day-message h3 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .women-day-message p {
+            font-size: 16px;
+            opacity: 0.95;
+        }
+        
+        /* Section Styles */
+        .section-container {
+            padding: 40px 20px;
+            margin: 30px 15px;
+            border-radius: 25px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.03);
+        }
+        
+        .programming-section {
+            background: linear-gradient(135deg, #fff8f0, #fff2e0);
+            border: 1px solid #ffe4bc;
+        }
+        
+        .engineering-section {
+            background: linear-gradient(135deg, #f0f7ff, #e3f0fd);
+            border: 1px solid #cce5ff;
+        }
+        
+        .accounting-section {
+            background: linear-gradient(135deg, #f0f9f0, #e3f5e3);
+            border: 1px solid #c8e6c9;
+        }
+        
+        .graphic-section {
+            background: linear-gradient(135deg, #faf0fa, #f5e6f5);
+            border: 1px solid #f3d9fa;
+        }
+        
+        .msoffice-section {
+            background: linear-gradient(135deg, #fff0f0, #ffe6e6);
+            border: 1px solid #ffcdd2;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+        
+        .section-title h2 {
+            font-size: 32px;
+            font-weight: 700;
+            display: inline-block;
+            padding: 0 35px;
+            background: white;
+            border-radius: 50px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            color: #2c3e50;
+            line-height: 2.2;
+        }
+        
+        .programming-section .section-title h2 { color: #e67e22; }
+        .engineering-section .section-title h2 { color: #3498db; }
+        .accounting-section .section-title h2 { color: #27ae60; }
+        .graphic-section .section-title h2 { color: #9b59b6; }
+        .msoffice-section .section-title h2 { color: #e74c3c; }
+        
+        /* Course Cards */
+        .row {
+            margin-left: -12px;
+            margin-right: -12px;
+        }
+        
+        .col-lg-3, .col-md-4, .col-sm-6 {
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+        
+        .course-card {
+            border: none;
+            border-radius: 16px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+            margin-bottom: 24px;
+            overflow: hidden;
+            position: relative;
+            background: white;
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.3s;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        
+        .course-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: currentColor;
+        }
+        
+        .programming-section .course-card::before { color: #e67e22; }
+        .engineering-section .course-card::before { color: #3498db; }
+        .accounting-section .course-card::before { color: #27ae60; }
+        .graphic-section .course-card::before { color: #9b59b6; }
+        .msoffice-section .course-card::before { color: #e74c3c; }
+        
+        .course-tag {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #ff6b6b;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 13px;
+            z-index: 2;
+            box-shadow: 0 3px 8px rgba(255,107,107,0.3);
+        }
+        
+        .course-category-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(255,255,255,0.95);
+            color: #2c3e50;
+            padding: 5px 15px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 12px;
+            z-index: 2;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .card-body {
+            padding: 25px 20px 20px;
+            flex: 1;
+        }
+        
+        .card-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            padding-right: 70px;
+        }
+        
+        .card-text {
+            font-size: 14px;
+            color: #7f8c8d;
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+        
+        .course-duration {
+            font-size: 14px;
+            color: #3498db;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        
+        .course-duration i {
+            margin-right: 5px;
+            font-size: 13px;
+        }
+        
+        .btn-whatsapp-enroll {
+            background: #25D366;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 15px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all 0.3s;
+            border: 1px solid #25D366;
+        }
+        
+        .btn-whatsapp-enroll:hover {
+            background: white;
+            color: #25D366;
+        }
+        
+        /* More Courses Card */
+        .more-courses-card {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            border-radius: 20px;
+            padding: 35px 25px;
+            text-align: center;
+            margin: 25px 0 10px;
+            box-shadow: 0 15px 35px rgba(52,152,219,0.3);
+        }
+        
+        .more-courses-card i {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        
+        .more-courses-card h4 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .more-courses-card p {
+            font-size: 16px;
+            margin-bottom: 20px;
+            opacity: 0.95;
+        }
+        
+        .more-courses-card .btn-call {
+            background: white;
+            color: #3498db;
+            border: none;
+            padding: 14px 35px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 16px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .more-courses-card .btn-call:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        
+        /* Contact Section - Updated with clickable links */
+        .bg-light {
+            background: white !important;
+            padding: 50px 20px !important;
+        }
+        
+        .category-title {
+            font-size: 28px;
+            color: #2c3e50;
+            border-bottom: 4px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            font-weight: 600;
+            display: inline-block;
+        }
+        
+        .contact-info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            background: #f8f9fa;
+            padding: 15px 20px;
+            border-radius: 15px;
+            border: 1px solid #eef2f6;
+            transition: all 0.3s;
+        }
+        
+        .contact-info-item:hover {
+            background: #edf2f7;
+            border-color: #3498db;
+        }
+        
+        .contact-info-item i {
+            font-size: 24px;
+            width: 45px;
+            color: #3498db;
+        }
+        
+        .contact-info-item a {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        
+        .contact-info-item h6 {
+            font-size: 15px;
+            margin-bottom: 3px;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+        
+        .contact-info-item p {
+            font-size: 14px;
+            color: #3498db;
+            margin: 0;
+            font-weight: 500;
+        }
+        
+        .contact-info-item p i {
+            font-size: 12px;
+            margin-left: 5px;
+            color: #3498db;
+        }
+        
+        .social-buttons {
+            display: flex;
+            gap: 15px;
+            margin: 30px 0;
+        }
+        
+        .social-buttons a {
+            flex: 1;
+            padding: 14px;
+            border-radius: 40px;
+            font-size: 16px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        
+        .social-buttons .btn-success {
+            background: #25D366;
+            border: 1px solid #25D366;
+            color: white;
+        }
+        
+        .social-buttons .btn-success:hover {
+            background: white;
+            color: #25D366;
+        }
+        
+        .social-buttons .btn-danger {
+            background: #E4405F;
+            border: 1px solid #E4405F;
+            color: white;
+        }
+        
+        .social-buttons .btn-danger:hover {
+            background: white;
+            color: #E4405F;
+        }
+        
+        /* Form */
+        .card {
+            border: none;
+            border-radius: 25px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.05);
+            padding: 30px !important;
+            background: white;
+            border: 1px solid #eef2f6;
+        }
+        
+        .card h4 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+        
+        .form-control, .form-select {
+            border: 2px solid #eef2f6;
+            border-radius: 12px;
+            padding: 14px 16px;
+            font-size: 15px;
+            margin-bottom: 15px;
+            width: 100%;
+            transition: all 0.3s;
+        }
+        
+        .form-control:focus, .form-select:focus {
+            border-color: #3498db;
+            box-shadow: 0 0 0 3px rgba(52,152,219,0.1);
+            outline: none;
+        }
+        
+        .btn-enroll {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            border: none;
+            padding: 16px !important;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 16px;
+            width: 100%;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+        
+        .btn-enroll:hover {
+            background: white;
+            color: #3498db;
+            border-color: #3498db;
+        }
+        
+        /* Footer - Updated with clickable links */
+        footer {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 50px 20px 25px;
+            margin-top: 40px;
+        }
+        
+        footer h5 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        footer p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.8);
+        }
+        
+        footer a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: all 0.3s;
+            font-size: 14px;
+        }
+        
+        footer a:hover {
+            color: white;
+            transform: translateX(5px);
+        }
+        
+        footer .contact-info a {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        
+        footer .contact-info i {
+            width: 20px;
+            color: #3498db;
+        }
+        
+        .social-links {
+            margin: 20px 0;
+        }
+        
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            font-size: 18px;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background: #3498db;
+            transform: translateY(-3px);
+        }
+        
+        .footer-links {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        hr {
+            margin: 30px 0 20px;
+            border-color: rgba(255,255,255,0.1);
+        }
+        
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            left: 20px;
+            width: 50px;
+            height: 50px;
+            background: #3498db;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+            z-index: 999;
+            box-shadow: 0 5px 20px rgba(52,152,219,0.4);
+        }
+        
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background: #2980b9;
+            transform: translateY(-5px);
+        }
+        
+        /* Loader */
+        .loader-wrapper {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+        
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid #3498db;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 26px;
+            }
+            
+            .hero-section .lead {
+                font-size: 14px;
+                padding: 0 15px;
+            }
+            
+            .timer-box {
+                margin: 0 5px;
+                padding: 10px 12px;
+                min-width: 65px;
+            }
+            
+            .timer-number {
+                font-size: 24px;
+            }
+            
+            .timer-label {
+                font-size: 9px;
+            }
+            
+            .student-types {
+                gap: 10px;
+            }
+            
+            .student-type-card {
+                min-width: calc(50% - 10px);
+                padding: 15px 10px;
+            }
+            
+            .section-title h2 {
+                font-size: 24px;
+                padding: 0 20px;
+            }
+            
+            .card-title {
+                font-size: 16px;
+            }
+            
+            .card-text {
+                font-size: 12px;
+            }
+             .course-card {
+                height: 280px;
+             }
+            
+            .course-duration {
+                font-size: 12px;
+            }
+            
+            .btn-whatsapp-enroll {
+                padding: 10px;
+                font-size: 13px;
+            }
+            
+            .more-courses-card h4 {
+                font-size: 20px;
+            }
+            
+            .more-courses-card p {
+                font-size: 14px;
+            }
+            
+            .category-title {
+                font-size: 24px;
+            }
+            
+            .social-buttons {
+                flex-direction: column;
+            }
+            
+            .footer-links {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .contact-info-item {
+                padding: 12px 15px;
+            }
+            
+            .contact-info-item p {
+                font-size: 13px;
+                word-break: break-all;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+
+<!-- Professional Navigation -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <img src="cad_logo.png" alt="CAD Logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-center">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#programming">Programming</a></li>
+                <li class="nav-item"><a class="nav-link" href="#engineering">Engineering</a></li>
+                <li class="nav-item"><a class="nav-link" href="#accounting">Accounting</a></li>
+                <li class="nav-item"><a class="nav-link" href="#graphic">Graphic Design</a></li>
+                <li class="nav-item"><a class="nav-link" href="#msoffice">MS Office</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                <li class="nav-item social-nav-icons">
+                    <a href="https://wa.me/919894865423?text=Hi%20I'm%20interested%20in%20your%20courses" target="_blank" class="whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/kumbakonamcadpoint_/" target="_blank" class="instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="btn btn-primary ms-3" style="background: linear-gradient(135deg, #3498db, #2980b9); border: none; border-radius: 30px; padding: 10px 25px;">
+                        <i class="fas fa-graduation-cap"></i> Enroll
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Floating Social Buttons -->
+<div class="floating-social">
+    <a href="https://wa.me/919894865423?text=Hi%20I'm%20interested%20in%20your%20courses" target="_blank" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="https://www.instagram.com/kumbakonamcadpoint_/" target="_blank" class="instagram-float">
+        <i class="fab fa-instagram"></i>
+    </a>
+</div>
+
+<!-- Back to Top Button -->
+<div class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+</div>
+
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+    <div class="container">
+        <div class="offer-badge">
+            <i class="fas fa-gift"></i> 30% Special Summer Offer <i class="fas fa-gift"></i>
+        </div>
+        <h1>Welcome to CADPOINT Training Centre</h1>
+        <p class="lead">Empower yourself with skills that matter. Special discount for all learners!</p>
+        
+        <div class="audience-tags">
+         
+            <span class="audience-tag"><i class="fas fa-user-graduate"></i> College</span>
+            <span class="audience-tag"><i class="fas fa-school"></i> School</span>
+            <span class="audience-tag"><i class="fas fa-briefcase"></i> Working</span>
+        </div>
+
+      
+    </div>
+</section>
+
+<!-- Student Types Section -->
+<div class="student-types">
+   
+    <div class="student-type-card">
+        <i class="fas fa-user-graduate"></i>
+        <h4>College</h4>
+        <p>Extra 10% off</p>
+    </div>
+    <div class="student-type-card">
+        <i class="fas fa-school"></i>
+        <h4>School</h4>
+        <p>Special batches</p>
+    </div>
+    <div class="student-type-card">
+        <i class="fas fa-briefcase"></i>
+        <h4>Working</h4>
+        <p>Weekend batches</p>
+    </div>
+</div>
+
+<!-- Women's Day Message -->
+<div class="women-day-message">
+    <i class="fas fa-university"></i>
+    <h3>CADPOINT Training Centre</h3>
+    <p>Empowering students with practical skills in Programming, Engineering Design, and Professional Software Training.</p>
+</div>
+
+<!-- Programming Section -->
+<section id="programming" class="programming-section section-container">
+    <div class="container">
+        <div class="section-title">
+            <h2><i class="fas fa-code me-2"></i>Programming</h2>
+        </div>
+        <div class="row" id="programmingCourses"></div>
+    </div>
+</section>
+
+<!-- Engineering Section -->
+<section id="engineering" class="engineering-section section-container">
+    <div class="container">
+        <div class="section-title">
+            <h2><i class="fas fa-cogs me-2"></i>Engineering</h2>
+        </div>
+        <div class="row" id="engineeringCourses"></div>
+        <div class="more-courses-card">
+            <i class="fas fa-tools"></i>
+            <h4>Need More Courses?</h4>
+            <p>Creo, NX-CAD, Tekla, Primavera, HVAC, MEP & more</p>
+            <a href="tel:+91904865423" class="btn-call">
+                <i class="fas fa-phone-alt"></i> Call Now
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Accounting Section -->
+<section id="accounting" class="accounting-section section-container">
+    <div class="container">
+        <div class="section-title">
+            <h2><i class="fas fa-calculator me-2"></i>Accounting & SAP</h2>
+        </div>
+        <div class="row" id="accountingCourses"></div>
+    </div>
+</section>
+
+<!-- Graphic Design Section -->
+<section id="graphic" class="graphic-section section-container">
+    <div class="container">
+        <div class="section-title">
+            <h2><i class="fas fa-paint-brush me-2"></i>Graphic Design</h2>
+        </div>
+        <div class="row" id="graphicCourses"></div>
+    </div>
+</section>
+
+<!-- MS Office Section -->
+<section id="msoffice" class="msoffice-section section-container">
+    <div class="container">
+        <div class="section-title">
+            <h2><i class="fas fa-file-alt me-2"></i>MS Office</h2>
+        </div>
+        <div class="row" id="msofficeCourses"></div>
+    </div>
+</section>
+
+<!-- Contact Section with Clickable Links -->
+<section id="contact" class="bg-light">
+    <div class="container">
+        <h2 class="category-title">Get In Touch</h2>
+        
+        <div class="row">
+            <div class="col-md-6">
+                <!-- Clickable Phone -->
+                <a href="tel:+919047745605" style="text-decoration: none;">
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h6>Call Us</h6>
+                            <p>+91 90477 45605 <i class="fas fa-phone"></i></p>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Clickable Email -->
+                <a href="mailto:cadpointkumbakonam@gmail.com?subject=Course%20Enquiry&body=Hi%2C%20I'm%20interested%20in%20your%20courses" style="text-decoration: none;">
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h6>Email Us</h6>
+                            <p>cadpointkumbakonam@gmail.com <i class="fas fa-envelope"></i></p>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Clickable WhatsApp -->
+                <a href="https://wa.me/919894865423?text=Hi%20I'm%20interested%20in%20your%20courses" target="_blank" style="text-decoration: none;">
+                    <div class="contact-info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h6>WhatsApp</h6>
+                            <p>+91 98948 65423 <i class="fab fa-whatsapp"></i></p>
+                        </div>
+                    </div>
+                </a>
+                
+                <!-- Clickable Instagram -->
+                <a href="https://www.instagram.com/kumbakonamcadpoint_/" target="_blank" style="text-decoration: none;">
+                    <div class="contact-info-item">
+                        <i class="fab fa-instagram"></i>
+                        <div>
+                            <h6>Instagram</h6>
+                            <p>@kumbakonamcadpoint_ <i class="fab fa-instagram"></i></p>
+                        </div>
+                    </div>
+                </a>
+                
+                <div class="social-buttons">
+                    <a href="https://wa.me/919894865423?text=Hi%20I'm%20interested%20in%20your%20courses" target="_blank" class="btn-success">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                    <a href="https://www.instagram.com/kumbakonamcadpoint_/" target="_blank" class="btn-danger">
+                        <i class="fab fa-instagram"></i> Follow on Instagram
+                    </a>
+                </div>
+            </div>
+            
+            <div class="col-md-6">
+                <div class="card">
+                    <h4>Quick Enquiry</h4>
+                    <form id="enquiryForm">
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                        <input type="tel" class="form-control" placeholder="Phone Number" required>
+                        
+                        <select class="form-control" id="courseSelect">
+                            <option>Select Course</option>
+                            <optgroup label="Programming">
+                                <option>Java</option><option>Python</option><option>JavaScript</option>
+                                <option>HTML/CSS</option><option>Full Stack</option><option>React</option><option>CISCO</option><option>Medical Coding</option><option>R Language</option><option>Data Analyst</option>
+                            </optgroup>
+                            <optgroup label="Engineering">
+                                <option>AutoCAD 2D</option><option>AutoCAD 3D</option><option>SolidWorks</option>
+                                <option>NX-CAD</option><option>Tekla</option><option>Primavera</option>
+                            </optgroup>
+                            <optgroup label="Accounting">
+                                <option>Basic Tally</option><option>Diploma Tally</option><option>Tally Prime</option>
+                                <option>SAP FICO</option><option>SAP MM</option><option>SAP HCM</option>
+                            </optgroup>
+                        </select>
+                        
+                        <select class="form-control" id="studentType">
+                            <option>I am a...</option>
+                            <option>Women's</option><option>College Student</option>
+                            <option>School Student</option><option>Working Professional</option>
+                        </select>
+                        
+                        <button type="submit" class="btn-enroll">Submit Enquiry <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer with Clickable Links -->
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <h5><i class="fas fa-graduation-cap"></i> Kumbakonam CAD Point</h5>
+                <p>Empowering all learners through quality education since 2008. Join us in celebrating women's day with special discounts!</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/kumbakonamcadpoint_/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/919894865423" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#programming">Programming</a></li>
+                    <li><a href="#engineering">Engineering</a></li>
+                    <li><a href="#accounting">Accounting</a></li>
+                    <li><a href="#graphic">Graphic Design</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5>Our Courses</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#programming">Programming</a></li>
+                    <li><a href="#engineering">Engineering CAD</a></li>
+                    <li><a href="#accounting">Tally & SAP</a></li>
+                    <li><a href="#graphic">Graphic Design</a></li>
+                    <li><a href="#msoffice">MS Office</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5>Contact Info</h5>
+                <div class="contact-info">
+                    <a href="https://maps.google.com/?q=Kumbakonam+Tamil+Nadu" target="_blank">
+                        <i class="fas fa-map-marker-alt"></i> Kumbakonam, TN
+                    </a>
+                    <a href="tel:+919047745605">
+                        <i class="fas fa-phone"></i> +91 90477 45605
+                    </a>
+                    <a href="mailto:cadpointkumbakonam@gmail.com">
+                        <i class="fas fa-envelope"></i> cadpointkumbakonam@gmail.com
+                    </a>
+                    <a href="https://wa.me/919894865423" target="_blank">
+                        <i class="fab fa-whatsapp"></i> +91 98948 65423
+                    </a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <p class="text-center mb-0">&copy; 2024 Kumbakonam CAD Point. All rights reserved. Happy Women's Day! 🌸</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// Course Data
+const courses = [
+    // Programming
+    { name: 'Java Programming', category: 'programming', description: 'Master Java programming from basics to advanced concepts', duration: '12 Weeks' },
+    { name: 'Python Programming', category: 'programming', description: 'Learn Python for web development, data science and automation', duration: '10 Weeks' },
+    { name: 'JavaScript', category: 'programming', description: 'Complete JavaScript course for web development', duration: '8 Weeks' },
+    { name: 'HTML & CSS', category: 'programming', description: 'Build responsive websites with HTML5 and CSS3', duration: '6 Weeks' },
+    { name: 'Full Stack Development', category: 'programming', description: 'Become a complete full stack web developer', duration: '16 Weeks' },
+    { name: 'React JS', category: 'programming', description: 'Build modern UIs with React JS framework', duration: '8 Weeks' },
+    { name: 'Node JS', category: 'programming', description: 'Server-side JavaScript with Node.js', duration: '8 Weeks' },
+    { name: 'PHP', category: 'programming', description: 'Server-side scripting with PHP', duration: '8 Weeks' },
+    { name: 'CISCO', category: 'programming', description: 'Networking Based Programming', duration: '9 Weeks' },
+    { name: 'DataAnalyst', category: 'programming', description: 'AI - Based', duration: '20 Weeks' },
+    { name: 'Medical Coding', category: 'programming', description: 'Medical', duration: '8 Weeks' },
+    { name: 'R Language', category: 'programming', description: 'Programming ', duration: '8 Weeks' },
+    
+    // Engineering
+    { name: 'AutoCAD 2D', category: 'engineering', description: 'Master 2D drafting and drawing with AutoCAD', duration: '6 Weeks' },
+    { name: 'AutoCAD 3D', category: 'engineering', description: 'Learn 3D modeling and visualization in AutoCAD', duration: '8 Weeks' },
+    { name: 'SolidWorks', category: 'engineering', description: 'Mechanical design and 3D modeling with SolidWorks', duration: '12 Weeks' },
+    { name: 'NX-CAD', category: 'engineering', description: 'Advanced CAD/CAM/CAE software from Siemens', duration: '14 Weeks' },
+    { name: 'Tekla', category: 'engineering', description: 'BIM software for structural engineering', duration: '10 Weeks' },
+    { name: 'Primavera', category: 'engineering', description: 'Project management software for engineering', duration: '8 Weeks' },
+    { name: 'HVAC', category: 'engineering', description: 'Heating, Ventilation, and Air Conditioning design', duration: '10 Weeks' },
+    { name: 'MEP', category: 'engineering', description: 'Mechanical, Electrical, and Plumbing systems', duration: '12 Weeks' },
+    
+    // Accounting
+    { name: 'Basic Tally', category: 'accounting', description: 'Fundamentals of Tally accounting software', duration: '60 Hours' },
+    { name: 'Diploma Tally', category: 'accounting', description: 'Comprehensive Tally diploma course', duration: '85 Hours' },
+    { name: 'Professional Tally', category: 'accounting', description: 'Advanced Tally for professionals', duration: '135 Hours' },
+    { name: 'Tally Prime', category: 'accounting', description: 'Latest Tally Prime features and functions', duration: '135 Hours' },
+    { name: 'SAP FICO', category: 'accounting', description: 'Financial Accounting and Controlling with SAP', duration: '90 Hours' },
+    { name: 'SAP MM', category: 'accounting', description: 'Materials Management with SAP', duration: '90 Hours' },
+    { name: 'SAP HCM', category: 'accounting', description: 'Human Capital Management with SAP', duration: '90 Hours' },
+
+    // Graphic Design
+    { name: 'Adobe Photoshop', category: 'graphic', description: 'Master photo editing and manipulation with Photoshop', duration: '10 Weeks' },
+    { name: 'Adobe Illustrator', category: 'graphic', description: 'Create vector graphics and illustrations with Illustrator', duration: '8 Weeks' },
+    { name: 'CorelDRAW', category: 'graphic', description: 'Professional graphic design and illustration with CorelDRAW', duration: '8 Weeks' },
+    { name: 'PageMaker', category: 'graphic', description: 'Desktop publishing and layout design with PageMaker', duration: '6 Weeks' },
+    { name: 'Dreamweaver', category: 'graphic', description: 'Website design and development with Dreamweaver', duration: '8 Weeks' },
+    { name: 'Premiere Pro', category: 'graphic', description: 'Professional video editing with Premiere Pro', duration: '8 Weeks' },
+    { name: 'After Effects', category: 'graphic', description: 'Motion graphics and visual effects with After Effects', duration: '10 Weeks' },
+    { name: 'Digital Marketing', category: 'graphic', description: 'SEO, social media marketing, and online promotion', duration: '8 Weeks' },
+    { name: 'Figma', category: 'graphic', description: 'UI/UX design and prototyping with Figma', duration: '8 Weeks' },
+    { name: 'InDesign', category: 'graphic', description: 'Professional page layout and publishing with InDesign', duration: '8 Weeks' },
+    
+    // MS Office
+    { name: 'MS Office Basic', category: 'msoffice', description: 'Word, Excel, PowerPoint basics', duration: '6 Weeks' },
+    { name: 'Excel Advanced', category: 'msoffice', description: 'Advanced Excel formulas, macros, and VBA', duration: '8 Weeks' },
+    { name: 'Word & PowerPoint Pro', category: 'msoffice', description: 'Professional document and presentation skills', duration: '4 Weeks' },
+    { name: 'Data Entry Course', category: 'msoffice', description: 'Typing and data entry with MS Office', duration: '6 Weeks' }
+];
+
+const whatsappNumber = '919894865423';
+
+function sendWhatsApp(courseName, duration) {
+    window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(`Hi! I'm interested in enrolling for ${courseName} (${duration}) with 30% Women's Day discount.`)}`, '_blank');
+}
+
+function displayCourses(category) {
+    const container = document.getElementById(category + 'Courses');
+    if (!container) return;
+    
+    container.innerHTML = '';
+    courses.filter(c => c.category === category).forEach((course, index) => {
+        container.innerHTML += `
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="card course-card ${category}-section">
+                    <span class="course-tag">30% OFF</span>
+                    <span class="course-category-badge">${category}</span>
+                    <div class="card-body">
+                        <h5 class="card-title">${course.name}</h5>
+                        <p class="card-text">${course.description}</p>
+                        <div class="course-duration"><i class="far fa-clock"></i> ${course.duration}</div>
+                        <button class="btn-whatsapp-enroll" onclick="sendWhatsApp('${course.name}', '${course.duration}')">
+                            <i class="fab fa-whatsapp"></i> Enroll via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        `;
+    });
+}
+
+function updateCountdown() {
+    let d = new Date();
+    d.setDate(d.getDate() + 14);
+    d.setHours(23, 59, 59);
+    let distance = d - new Date();
+    
+    document.getElementById('days').textContent = String(Math.floor(distance / (1000 * 60 * 60 * 24))).padStart(2, '0');
+    document.getElementById('hours').textContent = String(Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))).padStart(2, '0');
+    document.getElementById('minutes').textContent = String(Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60))).padStart(2, '0');
+    document.getElementById('seconds').textContent = String(Math.floor((distance % (1000 * 60)) / 1000)).padStart(2, '0');
+}
+
+displayCourses('programming');
+displayCourses('engineering');
+displayCourses('accounting');
+displayCourses('graphic');
+displayCourses('msoffice');
+
+setInterval(updateCountdown, 1000);
+updateCountdown();
+
+window.addEventListener('scroll', () => {
+    document.getElementById('backToTop').classList.toggle('show', window.scrollY > 300);
+});
+
+document.getElementById('backToTop').addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+window.addEventListener('load', () => {
+    document.getElementById('loader').style.opacity = '0';
+    setTimeout(() => document.getElementById('loader').style.display = 'none', 500);
+});
+
+document.getElementById('enquiryForm')?.addEventListener('submit', function(e) {
+    e.preventDefault();
+    let name = this.querySelector('input[type="text"]').value;
+    let phone = this.querySelector('input[type="tel"]').value;
+    let course = document.getElementById('courseSelect').value;
+    window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(`New Enquiry:\nName: ${name}\nPhone: ${phone}\nCourse: ${course}`)}`, '_blank');
+});
+
+// Smooth scrolling
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+        e.preventDefault();
+        let target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('navbarNav')?.classList.remove('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
